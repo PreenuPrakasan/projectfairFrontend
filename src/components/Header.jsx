@@ -31,7 +31,7 @@ function Header() {
           <Navbar.Brand>
             <Link to={'/'} className='text-light' style={{textDecoration:'none'}}><h3 className='text-light'><FontAwesomeIcon icon={faStackOverflow} className='me-1 fa-2x' />Project Fair</h3></Link>
           </Navbar.Brand>
-          {token && <button className='btn btn-warning rounded-0'><FontAwesomeIcon icon={faPowerOff} className='me-2' onClick={logout}/>Logout</button>}
+          {token && <button className='btn btn-warning rounded-0' onClick={logout}><FontAwesomeIcon icon={faPowerOff} className='me-2'/>Logout</button>}
         </Container>
       </Navbar>
     </>
