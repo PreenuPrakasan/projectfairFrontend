@@ -1,2 +1,2 @@
  
-export const serverUrl = 'https://projectfairbackend-etrg.onrender.com/'
+export const serverUrl = 'https://projectfairbackend-etrg.onrender.com'
